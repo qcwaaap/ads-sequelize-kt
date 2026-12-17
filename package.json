@@ -1,0 +1,19 @@
+{
+  "name": "ads-sequelize-kt",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node seed.js",
+    "queries": "node queries.js",
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sequelize": "^6.37.8",
+    "sqlite3": "^5.1.7"
+  }
+}

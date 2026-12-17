@@ -1,0 +1,12 @@
+body { background: #f7f5ed; color: #172f29; font: 17px/1.5 Arial, sans-serif }
+main { width: min(92%, 800px); margin: 6vh auto }
+header { font-weight: bold; color: #a43d18 }
+h1 { font: 500 clamp(31px, 7vw, 72px) Georgia, serif; margin: 36px 0 24px }
+nav, article { display: flex; gap: 12px; flex-wrap: wrap }
+nav { margin-bottom: 30px }
+a { color: #216452; text-underline-offset: 4px }
+nav a { padding: 8px 16px; border: 1px solid; border-radius: 24px; text-decoration: none }
+nav a:hover, [aria-current=true] { background: #174639; color: white }
+article { align-items: center; justify-content: space-between; padding: 20px 0; border-top: 1px solid #bec6b8 }
+h2 { font-size: 20px; margin: 0 0 4px }
+strong { white-space: nowrap; font-size: 21px }
